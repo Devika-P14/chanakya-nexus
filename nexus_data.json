@@ -1,0 +1,280 @@
+{
+  "users": {
+    "sanjana": {
+      "username": "sanjana",
+      "password_hash": "6b5d45a388970da7e4df0a72f44ecdb3:9ff4366aeef65218a967010a59084c4eda74204f9c80345f3e29a6749de2c858",
+      "name": "Sanjana MV",
+      "programme": "B.Tech CSAI",
+      "year": "2nd Year",
+      "bio": "Building AI & full-stack systems, microcontroller prototypes, and NSS community initiatives.",
+      "skills": [
+        "Python",
+        "Flask",
+        "PyTorch",
+        "LangChain",
+        "C++",
+        "Arduino"
+      ]
+    },
+    "arjun": {
+      "username": "arjun",
+      "password_hash": "04a7e0c9bb39b54f311336065d48e7eb:448ecc9236907f763c28b21b873752f366a92c519f15216134a21380552e18d8",
+      "name": "Arjun Rao",
+      "programme": "B.Tech CSAI",
+      "year": "2nd Year",
+      "bio": "Interested in graph algorithms, competitive programming, and backend engineering.",
+      "skills": [
+        "C++",
+        "Python",
+        "DSA",
+        "SQL",
+        "Linux"
+      ]
+    },
+    "meera": {
+      "username": "meera",
+      "password_hash": "e1bdf88e87244cf608a8b90fef81a6df:dc6bc70877923a9e7d8df625d59238be8da356421de6959534a70e81bc4241b4",
+      "name": "Meera Nair",
+      "programme": "B.Tech EECS",
+      "year": "2nd Year",
+      "bio": "Embedded systems and robotics enthusiast working on STM32 & ESP32 sensor networks.",
+      "skills": [
+        "Embedded C",
+        "ESP32",
+        "MATLAB",
+        "Verilog",
+        "Python"
+      ]
+    },
+    "rohan": {
+      "username": "rohan",
+      "password_hash": "44813d1bd1e9ba949b752e096d279f26:fd6eb4d58ab2d8b4149dc98b12efe77e5e47572d726ef10c69e1d49ff2d6bd6e",
+      "name": "Rohan Kulkarni",
+      "programme": "B.Tech EVE",
+      "year": "3rd Year",
+      "bio": "VLSI design, FPGA prototyping, and hardware-software co-design.",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "C++",
+        "Python"
+      ]
+    },
+    "kavya": {
+      "username": "kavya",
+      "password_hash": "dca919b9d4b497b83b59f3ed470c6fb6:c098721eda596f4432290c7ca25e93741d7672d2002bff7f363d213919fbb20b",
+      "name": "Kavya Shetty",
+      "programme": "B.Tech CSAI",
+      "year": "2nd Year",
+      "bio": "NLP researcher and hackathon builder exploring RAG pipelines and computer vision.",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "LangChain",
+        "React",
+        "FastAPI"
+      ]
+    },
+    "vikram": {
+      "username": "vikram",
+      "password_hash": "fb32815d592d4a409057b281c920eaa6:276ae65053fd1df9dded5b35622124e5a40ae09362c91b1a612df3e577511a34",
+      "name": "Vikramaditya S",
+      "programme": "B.Tech CSAI",
+      "year": "1st Year",
+      "bio": "First-year CSAI student learning data structures, web dev, and open source.",
+      "skills": [
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    }
+  },
+  "adj_list": {
+    "sanjana": [
+      "arjun",
+      "kavya"
+    ],
+    "arjun": [
+      "sanjana",
+      "kavya",
+      "meera"
+    ],
+    "meera": [
+      "rohan",
+      "arjun"
+    ],
+    "rohan": [
+      "meera"
+    ],
+    "kavya": [
+      "vikram",
+      "sanjana",
+      "arjun"
+    ],
+    "vikram": [
+      "kavya"
+    ]
+  },
+  "pending_requests": {
+    "sanjana": [
+      "vikram"
+    ],
+    "arjun": [],
+    "meera": [],
+    "rohan": [],
+    "kavya": [],
+    "vikram": []
+  },
+  "notifications": {
+    "sanjana": [
+      {
+        "id": "ef04c885",
+        "message": "Vikramaditya S (@vikram) sent you a connection request.",
+        "category": "request",
+        "time": "11:32 PM"
+      }
+    ],
+    "arjun": [
+      {
+        "id": "41f42b26",
+        "message": "Sanjana MV liked your post 'Visualizing BFS & Jaccard Similarity for Campus Graphs'.",
+        "category": "like",
+        "time": "11:32 PM"
+      },
+      {
+        "id": "744c1d8f",
+        "message": "Kavya Shetty replied to your comment.",
+        "category": "reply",
+        "time": "11:32 PM"
+      }
+    ],
+    "meera": [
+      {
+        "id": "c48f36d1",
+        "message": "Rohan Kulkarni liked your post 'ESP32 + Ultrasonic Sensor Smart Attendance Node'.",
+        "category": "like",
+        "time": "11:32 PM"
+      }
+    ],
+    "rohan": [],
+    "kavya": [
+      {
+        "id": "9f792202",
+        "message": "Arjun Rao commented on 'Built a RAG PDF Assistant with LangChain & FAISS'.",
+        "category": "comment",
+        "time": "11:32 PM"
+      },
+      {
+        "id": "5f0452f0",
+        "message": "Arjun Rao liked your post 'Built a RAG PDF Assistant with LangChain & FAISS'.",
+        "category": "like",
+        "time": "11:32 PM"
+      },
+      {
+        "id": "c830890e",
+        "message": "Sanjana MV liked your post 'Built a RAG PDF Assistant with LangChain & FAISS'.",
+        "category": "like",
+        "time": "11:32 PM"
+      }
+    ],
+    "vikram": []
+  },
+  "posts": {
+    "54012fd7": {
+      "post_id": "54012fd7",
+      "author": "kavya",
+      "title": "Built a RAG PDF Assistant with LangChain & FAISS",
+      "content": "Just finished benchmarking semantic chunking on lecture notes! Using FAISS + HuggingFace embeddings cut retrieval latency under 120ms.",
+      "image_data": "",
+      "community_id": "csai_builders",
+      "timestamp": 1795802564.2132072,
+      "created_str": "Nov 27, 11:32 PM",
+      "edited": false,
+      "likes": [
+        "sanjana",
+        "arjun"
+      ],
+      "comments": [
+        {
+          "comment_id": "e5070d9a",
+          "author": "arjun",
+          "text": "Awesome work Kavya! Did you use cosine similarity or L2 distance in FAISS?",
+          "timestamp": 1795802564.213308,
+          "edited": false,
+          "replies": [
+            {
+              "comment_id": "2d87ce0b",
+              "author": "kavya",
+              "text": "Normalized vectors + Inner Product (cosine similarity)!",
+              "timestamp": 1795802564.213358,
+              "edited": false,
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    "115db0e1": {
+      "post_id": "115db0e1",
+      "author": "arjun",
+      "title": "Visualizing BFS & Jaccard Similarity for Campus Graphs",
+      "content": "Modeling student connections as an unweighted adjacency list makes 1st/2nd/3rd degree pathfinding run in O(V + E).",
+      "image_data": "",
+      "community_id": "csai_builders",
+      "timestamp": 1795802564.2133965,
+      "created_str": "Nov 27, 11:32 PM",
+      "edited": false,
+      "likes": [
+        "sanjana"
+      ],
+      "comments": []
+    },
+    "e716305a": {
+      "post_id": "e716305a",
+      "author": "meera",
+      "title": "ESP32 + Ultrasonic Sensor Smart Attendance Node",
+      "content": "Tested our low-power ESP32 prototype in the EECS lab today with I2C LCD feedback.",
+      "image_data": "",
+      "community_id": "embedded_iot",
+      "timestamp": 1795802564.2134316,
+      "created_str": "Nov 27, 11:32 PM",
+      "edited": false,
+      "likes": [
+        "rohan"
+      ],
+      "comments": []
+    }
+  },
+  "communities": {
+    "csai_builders": {
+      "id": "csai_builders",
+      "name": "CSAI Builders Club",
+      "description": "AI, ML, RAG & Full-Stack projects at Chanakya University.",
+      "members": [
+        "vikram",
+        "sanjana",
+        "arjun",
+        "kavya"
+      ]
+    },
+    "embedded_iot": {
+      "id": "embedded_iot",
+      "name": "Embedded & Robotics Lab",
+      "description": "Arduino, ESP32, STM32, and VLSI hardware hackers.",
+      "members": [
+        "rohan",
+        "sanjana",
+        "meera"
+      ]
+    },
+    "nss_impact": {
+      "id": "nss_impact",
+      "name": "NSS & Social Impact",
+      "description": "Community teaching, rural tech awareness & volunteering.",
+      "members": [
+        "sanjana"
+      ]
+    }
+  }
+}
